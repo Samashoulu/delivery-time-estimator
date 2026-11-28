@@ -1,0 +1,22 @@
+{
+  "metric_for_selection": "mae",
+  "best_model": "ridge",
+  "models": {
+    "ridge": {
+      "mae": 2.4992,
+      "rmse": 2.9719
+    },
+    "random_forest": {
+      "mae": 3.4646,
+      "rmse": 3.9891
+    },
+    "xgboost": {
+      "mae": 2.9834,
+      "rmse": 3.275
+    },
+    "lightgbm": {
+      "mae": 4.5014,
+      "rmse": 5.4873
+    }
+  }
+}

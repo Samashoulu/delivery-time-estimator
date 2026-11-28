@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# Temporary model for early deploy testing (rebuilt by deploy/dummy_model.py).
+deploy/dummy_model.joblib
+# Large raw data should not be committed (folder is kept via .gitkeep).
+data/raw/*
+!data/raw/.gitkeep
+# NOTE: modeling/best_model.joblib and features/preprocessor.joblib ARE committed (contract handoffs).
